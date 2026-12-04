@@ -78,3 +78,4 @@ Pour refaire l'analyse avec d'autres seuils ou de nouvelles données, modifier s
 - Le NDVI est à 10 m : un pixel de bord peut mélanger arbre et chaussée (le masque des bâtiments limite ce biais).
 - Les cellules du bord de l'arrondissement ne sont que partiellement couvertes : leur volume est réduit.
 
+
